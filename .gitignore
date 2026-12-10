@@ -1,0 +1,10 @@
+.DS_Store
+.idea/
+.venv/
+*.egg-info/
+build/
+dist/
+__pycache__/
+pyrightconfig.json
+e2e_tests/output/
+e2e_tests/data/*.fai
