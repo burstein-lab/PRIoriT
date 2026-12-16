@@ -21,6 +21,13 @@ especially in the context of understudied bacterial hosts.
 
 ## Installation
 
+### Getting the code
+
+Clone the repository and enter its root, where all the commands below are run:  
+`git clone https://github.com/burstein-lab/PRIoriT.git && cd PRIoriT`
+
+Alternatively, download the ZIP from the GitHub page (Code → Download ZIP), unzip it, and `cd` into the folder.
+
 ### Prerequisites
 
 - Linux
@@ -47,6 +54,21 @@ especially in the context of understudied bacterial hosts.
 We provide support for Windows and macOS as a best effort through a Docker image. Docker itself is the only
 prerequisite; all other requirements are handled by `priorit-docker`, which replaces the regular `priorit` command in
 this workflow. On Windows, use `priorit-docker.cmd` in the same way.
+
+#### Docker Prerequisites
+- [Docker Desktop](https://www.docker.com/products/docker-desktop/), installed and running.
+- About 25 GB of free disk space: 18 GB for the model and HMM profiles, and the rest for the image.
+
+On Apple Silicon Macs the image runs under x86-64 emulation, which needs Rosetta:
+
+1. Install Rosetta, if it is not installed yet:  
+`softwareupdate --install-rosetta --agree-to-license`
+
+2. In Docker Desktop, open Settings → General → Virtual Machine Options, select *Apple Virtualization framework*,
+turn on *Use Rosetta for x86_64/amd64 emulation on Apple Silicon*, and click *Apply & restart*.
+
+**Note:** QEMU emulation, which the default *Docker VMM* option uses, might not work: the build can fail at
+`priorit setup` with `qemu: uncaught target signal 11 (Segmentation fault)`.
 
 #### Docker Image Setup
 1. Build the Docker image from the repository root:  

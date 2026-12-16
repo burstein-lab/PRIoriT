@@ -305,6 +305,18 @@ def cmd_predict(args) -> int:
         f"Results written to {outdir}: {PREDICTIONS_FILE_NAME}, {SEQUENCES_FILE_NAME} and "
         f"{RUN_INFO_FILE_NAME}"
     )
+    if predictions_df.empty:
+        modes_with_lower_threshold = [
+            f"{mode} ({threshold})"
+            for mode, threshold in MODES.items()
+            if threshold < score_threshold
+        ]
+        if modes_with_lower_threshold:
+            logger.info(
+                f"No oriT candidates passed the score threshold {score_threshold}. A mode with a "
+                f"lower threshold may find some: --mode "
+                + " or --mode ".join(modes_with_lower_threshold)
+            )
     return 0
 
 
