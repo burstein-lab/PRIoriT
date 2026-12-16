@@ -1,0 +1,28 @@
+repDNA — modified version
+=========================
+
+This is a MODIFIED version of repDNA, redistributed under the GNU General Public License v3
+(see LICENSE). The modifications are:
+
+  Derived from   liufule12/repDNA commit 8c260a5, 12 May 2015
+                 (the last upstream commit; the package reports version 1.1.4)
+  Modified by    the Burstein lab, three commits on 10 July 2025, ending at 8dbee59
+                 on branch performance_work of github.com/burstein-lab/repDNA
+  Modified here  when vendored into priorit, 1 October 2026
+
+The Burstein lab's changes:
+
+  be45630  Fix imports        self-imports restored to the absolute form
+                              `from repDNA.x import y`. Upstream commit e394b2f had changed
+                              them to `from x import y`, which only resolves under Python 2
+  f5030b8  Improve the KNC calculation performance   psenacutil.py, util.py
+  8dbee59  Improve the DAC calculation performance   acutil.py
+
+Changed here, when vendoring:
+
+  1. The 34 absolute self-imports rewritten to relative form, `from .util import ...`, so the
+     copy resolves inside priorit._vendor rather than against an installed repDNA
+  2. doc/, example/ and test/ removed
+
+No computation was changed. `make_dac_vec` and `make_knc_vec` produce byte-identical output over a
+fixed sequence before and after the import rewrite.

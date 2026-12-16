@@ -1,0 +1,10 @@
+.git
+.venv
+.idea
+.ruff_cache
+**/__pycache__
+*.egg-info
+build
+dist
+e2e_tests/output
+e2e_tests/data/*.fai
