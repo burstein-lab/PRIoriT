@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use PRIoriT, please cite the preprint below."
+title: "PRIoriT"
+version: "1.0.0"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/burstein-lab/PRIoriT"
+authors:
+  - family-names: "Ben-Shir"
+    given-names: "Ori"
+    orcid: "https://orcid.org/0009-0006-6095-8108"
+  - family-names: "Burstein"
+    given-names: "David"
+    orcid: "https://orcid.org/0000-0002-6219-1880"
+preferred-citation:
+  type: article
+  title: "PRIoriT: Revealing the Origins of Transfer Across the Prokaryotic Tree of Life"
+  authors:
+    - family-names: "Ben-Shir"
+      given-names: "Ori"
+      orcid: "https://orcid.org/0009-0006-6095-8108"
+    - family-names: "Burstein"
+      given-names: "David"
+      orcid: "https://orcid.org/0000-0002-6219-1880"
+  journal: "bioRxiv"
+  year: 2026
+  doi: "10.64898/2026.12.17.774924"
