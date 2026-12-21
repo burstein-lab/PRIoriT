@@ -190,12 +190,19 @@ When reporting a problem, please attach `priorit.log` and the `logs/` directory 
 ## License
 PRIoriT is released under the GNU General Public License v3.0 or later (GPL-3.0-or-later).
 
-<!--
-
 ## Citation
 
 If you use PRIoriT in your research, please cite our paper:
 
-(Add citation information here when available)
+Ben-Shir O, Burstein D. PRIoriT: Revealing the Origins of Transfer Across the Prokaryotic Tree of Life.
+bioRxiv 2026.12.17.774924; doi: [https://doi.org/10.64898/2026.12.17.774924](https://doi.org/10.64898/2026.12.17.774924)
 
--->
+```bibtex
+@article{benshir2026priorit,
+  author  = {Ben-Shir, Ori and Burstein, David},
+  title   = {{PRIoriT}: Revealing the Origins of Transfer Across the Prokaryotic Tree of Life},
+  journal = {bioRxiv},
+  year    = {2026},
+  doi     = {10.64898/2026.12.17.774924}
+}
+```
